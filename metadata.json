@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Management & Menu Portal",
+  "description": "An interactive restaurant system combining a luxury customer digital menu and QR bill checker with staff portals for Waiters, Accountants, and Owners.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
